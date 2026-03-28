@@ -1,0 +1,19 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(npm init:*)",
+      "Bash(npm install:*)",
+      "Bash(pip install:*)",
+      "Bash(python -c \":*)",
+      "Bash(wc -l /c/Users/Administrator/Desktop/MetaFB1025_bot/*.py /c/Users/Administrator/Desktop/MetaFB1025_bot/**/*.py)",
+      "Bash(sort -k2)",
+      "Bash(python -c \"import py_compile; py_compile.compile\\(''plugins/content_pack.py'', doraise=True\\); py_compile.compile\\(''bot.py'', doraise=True\\); print\\(''OK''\\)\")",
+      "WebSearch",
+      "WebFetch(domain:help.aliyun.com)",
+      "WebFetch(domain:www.alibabacloud.com)",
+      "Bash(curl -s https://yunwu.ai/v1/models -H \"Authorization: Bearer sk-1LJaRGNbx8qFa8bAFyhnCasyyJvzSeTcNuzBjhIMFChxnSET\")",
+      "Bash(python -c \"import sys,json; data=json.load\\(sys.stdin\\); models=[m[''''id''''] for m in data.get\\(''''data'''',[]\\)]; print\\(f''''Total: {len\\(models\\)}''''\\); [print\\(m\\) for m in sorted\\(models\\)]\")",
+      "Bash(curl -s https://yunwu.ai/v1/models -H \"Authorization: Bearer sk-DOZ0K96nG7aubsAB4YPZUa4ewdNcpjUbE2LrAMBCXxPgw9OF\")"
+    ]
+  }
+}
